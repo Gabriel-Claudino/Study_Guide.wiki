@@ -1,21 +1,19 @@
-# Interview Study Guide:
+# Study Guide:
 
-[1. Core Devops](https://github.com/Gabriel-Claudino/Interview/wiki/01.-core-devops)
+[0. Linux Booting Process](https://github.com/Gabriel-Claudino/Study_Guide/wiki/0.-Linux-Booting-Process)
 
-[2. CI/CD](https://github.com/Gabriel-Claudino/Interview/wiki/02.-cicd)
+[1. Linux Shutdown Process](https://github.com/Gabriel-Claudino/Study_Guide/wiki/1.-Linux-Shutdown-Process)
 
-[3. IAC](https://github.com/Gabriel-Claudino/Interview/wiki/03.-iac)
+[2. Linux Tips](https://github.com/Gabriel-Claudino/Study_Guide/wiki/2.-Linux-Tips)
 
-[4. Orchestration](https://github.com/Gabriel-Claudino/Interview/wiki/04.-orchestration)
+[3. Network Open System Interconnections (OSI)](https://github.com/Gabriel-Claudino/Study_Guide/wiki/3.-Network-Open-System-Interconnections-(OSI))
 
-[5. Kubernetes](https://github.com/Gabriel-Claudino/Interview/wiki/05.-kubernetes)
+[4. Network TCP IP Layers](https://github.com/Gabriel-Claudino/Study_Guide/wiki/4.-Network-TCP-IP-Layers)
 
-[6. Linux](https://github.com/Gabriel-Claudino/Interview/wiki/06.-linux)
+[5. Network Tips](https://github.com/Gabriel-Claudino/Study_Guide/wiki/5.-Network-Tips)
 
-[7. Networking](https://github.com/Gabriel-Claudino/Interview/wiki/07.-networking)
+[6. Database General](https://github.com/Gabriel-Claudino/Study_Guide/wiki/6.-Database-General)
 
-[8. Shell](https://github.com/Gabriel-Claudino/Interview/wiki/08.-shell)
+[7. Oracle Database](https://github.com/Gabriel-Claudino/Study_Guide/wiki/7.-Oracle-Database)
 
-[9. Python](https://github.com/Gabriel-Claudino/Interview/wiki/09.-python-aws)
-
-[10. Real World](https://github.com/Gabriel-Claudino/Interview/wiki/10.-real-world)
+[8. PostgreSQL Database](https://github.com/Gabriel-Claudino/Study_Guide/wiki/8.-PostgreSQL-Database)
